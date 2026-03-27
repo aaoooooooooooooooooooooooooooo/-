@@ -1,0 +1,89 @@
+/* 全局重置样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Microsoft YaHei", sans-serif;
+  padding: 10px;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+ul {
+  list-style: none;
+}
+
+:root{
+  --primary-color: #ff4400;
+  --secondary-color: #333;
+  --light-color: #fff;
+  --gray-color: #999;
+}
+
+/* 先写 input + button 公共样式，再写 button 单独样式（包括 hover/active） */
+/* 公共样式：input 和 button 通用 */
+input, button {
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+/* 按钮样式：单独写 button，优先级更高，且 hover/active 紧跟其后 */
+button {
+  padding: 6px 12px;
+  margin: 5px;
+  background: #0088ff;
+  color: white;
+  cursor: pointer;
+  /* 补充 transition：让 hover 效果更丝滑 */
+  transition: all 0.2s ease;
+}
+
+/* hover 样式：紧跟 button 基础样式，避免被覆盖 */
+button:hover {
+  background: var(--primary-color); /* 用自定义变量，更统一 */
+  color: var(--light-color); /* 保持文字白色，视觉更清晰 */
+  /* 可选：加一点阴影增强效果 */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* active 样式：点击时效果 */
+button:active {
+  opacity: 0.8; /* 把 0.5 改成 0.8，避免太透明看不清 */
+  transform: scale(0.98); /* 可选：点击时轻微缩小，增强交互感 */
+}
+
+/* 链接样式 */
+a {
+  color: #0088ff;
+  text-decoration: none;
+  margin: 5px;
+}
+
+/* 商品卡片样式 */
+.goods-item {
+  border: 1px solid #eee;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+/* 适配移动端 */
+@media (max-width: 768px) {
+  body {
+    padding: 5px;
+  }
+  .goods-item {
+    padding: 8px;
+  }
+}

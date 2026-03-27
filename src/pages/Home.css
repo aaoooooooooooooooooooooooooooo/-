@@ -1,0 +1,328 @@
+/* src/pages/Home.css */
+
+/* 页面整体样式 */
+.home-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === 轮播图区域 === */
+.carousel-section {
+  margin-bottom: 20px;
+}
+
+/* === 主要内容区域 === */
+.main-content {
+  display: flex;
+  gap: 20px;
+}
+
+/* 左侧侧边栏 */
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+/* 中间筛选区域 */
+.filter-area {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+/* 右侧商品区域 */
+.main-area {
+  flex: 1;
+}
+
+/* === 搜索区域 === */
+.search-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+/* 搜索容器 */
+.search-container {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-form {
+  width: 100%;
+}
+
+/* 搜索框布局 */
+.search-box {
+  display: flex;
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 50px 12px 15px;
+  border: 2px solid #ff4400;
+  border-radius: 8px 0 0 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.search-box input:focus {
+  border-color: #ff6600;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 68, 0, 0.1);
+}
+
+/* 清空按钮 */
+.clear-btn {
+  position: absolute;
+  right: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 20px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.clear-btn:hover {
+  color: #ff4400;
+  background: #fff2e8;
+}
+
+/* 搜索按钮 */
+.search-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 50px;
+  background: #ff4400;
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #ff6600;
+}
+
+/* 搜索建议样式 */
+.search-suggestions {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  max-height: 300px;
+  overflow-y: auto;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.suggestions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+  color: #666;
+  background: #f8f9fa;
+  border-radius: 8px 8px 0 0;
+}
+
+.clear-history {
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.clear-history:hover {
+  color: #ff4400;
+  background: #fff2e8;
+}
+
+.suggestion-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #f8f9fa;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+}
+
+.suggestion-item:hover {
+  background: #f8f9fa;
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+  border-radius: 0 0 8px 8px;
+}
+
+/* === 搜索状态显示 === */
+.search-status {
+  background: linear-gradient(135deg, #fff2e8 0%, #ffecd8 100%);
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.status-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ff4400;
+  font-size: 16px;
+}
+
+.status-content strong {
+  font-weight: 600;
+  color: #cc3300;
+}
+
+.cancel-search {
+  background: rgba(255, 68, 0, 0.1);
+  border: 1px solid #ff4400;
+  color: #ff4400;
+  padding: 6px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.cancel-search:hover {
+  background: #ff4400;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* === 商品展示区域 === */
+.products-section {
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ff4400;
+  display: inline-block;
+}
+
+/* === 响应式设计 === */
+@media (max-width: 1024px) {
+  .main-content {
+    gap: 15px;
+  }
+  
+  .sidebar {
+    width: 180px;
+  }
+  
+  .filter-area {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    padding: 10px;
+  }
+  
+  .main-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .sidebar {
+    width: 100%;
+  }
+  
+  .filter-area {
+    width: 100%;
+  }
+  
+  .search-section {
+    padding: 15px;
+  }
+  
+  .search-container {
+    max-width: 100%;
+  }
+  
+  .products-section {
+    padding: 15px;
+  }
+  
+  .search-suggestions {
+    position: fixed;
+    top: auto;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    max-height: 50vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-section {
+    padding: 10px;
+  }
+  
+  .products-section {
+    padding: 10px;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+}

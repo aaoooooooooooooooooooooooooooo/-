@@ -1,0 +1,257 @@
+.payment-success-page {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-top: 100px;
+}
+
+.success-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.success-icon {
+  margin-bottom: 30px;
+}
+
+.success-container h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* 订单详情 */
+.order-details {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.detail-row span:first-child {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.detail-row span:last-child {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.order-id {
+  font-family: 'Courier New', monospace;
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff4400;
+}
+
+/* 成功消息 */
+.success-message {
+  margin-bottom: 30px;
+}
+
+.success-message p {
+  font-size: 16px;
+  color: #28a745;
+  margin-bottom: 5px;
+}
+
+/* 操作按钮 */
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.continue-shopping,
+.view-orders {
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.continue-shopping {
+  background: #ff4400;
+  color: white;
+}
+
+.continue-shopping:hover {
+  background: #ff6a00;
+  text-decoration: none;
+  color: white;
+}
+
+.view-orders {
+  background: #6c757d;
+  color: white;
+}
+
+.view-orders:hover {
+  background: #5a6268;
+  text-decoration: none;
+  color: white;
+}
+
+/* 订单状态 */
+.order-status {
+  margin-bottom: 30px;
+}
+
+.order-status h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.status-timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+.status-timeline::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #e9ecef;
+}
+
+.status-item {
+  position: relative;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.status-item:last-child {
+  margin-bottom: 0;
+}
+
+.status-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e9ecef;
+  position: absolute;
+  left: -25px;
+  top: 5px;
+}
+
+.status-item.active .status-dot {
+  background: #ff4400;
+}
+
+.status-content {
+  flex: 1;
+  text-align: left;
+}
+
+.status-content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.status-content p {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.status-item.active .status-content h4 {
+  color: #ff4400;
+}
+
+/* 客服信息 */
+.customer-service {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.customer-service p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 5px;
+}
+
+.service-phone {
+  font-weight: 600;
+  color: #ff4400;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .payment-success-page {
+    padding: 10px;
+    padding-top: 80px;
+  }
+  
+  .success-container {
+    padding: 30px 20px;
+  }
+  
+  .success-container h1 {
+    font-size: 24px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .continue-shopping,
+  .view-orders {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .success-container {
+    padding: 20px 15px;
+  }
+  
+  .success-container h1 {
+    font-size: 20px;
+  }
+  
+  .order-details {
+    padding: 15px;
+  }
+  
+  .status-content h4 {
+    font-size: 14px;
+  }
+  
+  .status-content p {
+    font-size: 13px;
+  }
+}

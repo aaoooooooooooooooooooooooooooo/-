@@ -1,0 +1,66 @@
+.transition-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.transition-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.transition-wrapper.entering .transition-content {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.transition-wrapper.leaving .transition-content {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+/* 页面进入动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 页面离开动画 */
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+/* 为不同页面添加特定的动画 */
+.home-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.cart-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.detail-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.category-page {
+  animation: fadeIn 0.5s ease;
+}
